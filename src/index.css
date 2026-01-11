@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+
+
+  --color-background: #F4F7FB;        /* hsl(216,33%,97%) */
+--color-foreground: #1F3B75;        /* hsl(224,63%,33%) */
+
+--color-card: #FFFFFF;              /* hsl(0,0%,100%) */
+--color-card-foreground: #1F3B75;
+
+--color-popover: #FFFFFF;
+--color-popover-foreground: #1F3B75;
+
+--color-primary: #3EA7FF;           /* hsl(212,100%,62%) */
+--color-primary-foreground: #FFFFFF;
+
+--color-secondary: #F4F7FB;
+--color-secondary-foreground: #1F3B75;
+
+--color-muted: #EEF2F6;             /* hsl(216,20%,95%) */
+--color-muted-foreground: #6B7A99;  /* hsl(224,20%,50%) */
+
+--color-accent: #2ECB71;            /* hsl(145,63%,49%) */
+--color-accent-foreground: #FFFFFF;
+
+--color-destructive: #F03A36;       /* hsl(0,84%,60%) */
+--color-destructive-foreground: #FFFFFF;
+
+--color-border: #E3E7ED;            /* hsl(220,13%,91%) */
+--color-input: #E3E7ED;
+--color-ring: #3EA7FF;
+
+--color-radius: 0.75rem;
+
+/* Clinical */
+--color-clinical-blue-dark: #1F3B75;
+--color-linical-blue-light: #3EA7FF;
+--color-clinical-success: #2ECB71;
+--color-clinical-warning: #F4A623;  /* hsl(38,92%,50%) */
+--color-clinical-bg: #F4F7FB;
+
+/* Sidebar */
+--color-sidebar-background: #FFFFFF;
+--color-sidebar-foreground: #1F3B75;
+--color-sidebar-primary: #3EA7FF;
+--color-sidebar-primary-foreground: #FFFFFF;
+--color-sidebar-accent: #F4F7FB;
+--color-sidebar-accent-foreground: #1F3B75;
+--color-sidebar-border: #E3E7ED;
+--color-sidebar-ring: #3EA7FF;
+
+
+  }
+
+  .dark {
+  --color-background: #0F1C33;         /* hsl(224,63%,10%) */
+--color-foreground: #FAFAFA;        /* hsl(0,0%,98%) */
+
+--color-card: #1B2A44;               /* hsl(224,50%,15%) */
+--color-card-foreground: #FAFAFA;
+
+--color-popover: #1B2A44;
+--color-popover-foreground: #FAFAFA;
+
+--color-primary: #3EA7FF;
+--color-primary-foreground: #FFFFFF;
+
+--color-secondary: #243554;          /* hsl(224,50%,20%) */
+--color-secondary-foreground: #FAFAFA;
+
+--color-muted: #243554;
+--color-muted-foreground: #AAB3C5;   /* hsl(220,10%,70%) */
+
+--color-accent: #2ECB71;
+--color-accent-foreground: #FFFFFF;
+
+--color-destructive: #F03A36;
+--color-destructive-foreground: #FFFFFF;
+
+--color-border: #2F3E5C;             /* hsl(224,40%,25%) */
+--color-input: #2F3E5C;
+--color-ring: #3EA7FF;
+
+/* Clinical */
+--color-clinical-blue-dark: #1F3B75;
+--color-clinical-blue-light: #3EA7FF;
+--color-clinical-success: #2ECB71;
+--color-clinical-warning: #F4A623;
+--color-clinical-bg: #0F1C33;
+
+/* Sidebar */
+--color-sidebar-background: #1B2A44;
+--color-sidebar-foreground: #FAFAFA;
+--color-sidebar-primary: #3EA7FF;
+--color-sidebar-primary-foreground: #FFFFFF;
+--color-sidebar-accent: #243554;
+--color-sidebar-accent-foreground: #FAFAFA;
+--color-sidebar-border: #2F3E5C;
+--color-sidebar-ring: #3EA7FF;
+
+  }
+
