@@ -10,7 +10,7 @@ const dentists = [
 
 export const DentistPerformance = () => {
   return (
-    <Card className="p-6 card-shadow">
+    <Card className="p-6 border border-border">
       <div className="mb-6">
         <h3 className="text-lg font-semibold text-foreground">Desempenho de Dentistas</h3>
         <p className="text-sm text-muted-foreground">Métricas do mês atual</p>

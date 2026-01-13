@@ -5,7 +5,7 @@ import { DollarSign, TrendingUp, FileText } from "lucide-react";
 
 export const FinancialSummary = () => {
   return (
-    <Card className="p-6 card-shadow">
+    <Card className="p-6 border border-border">
       <div className="flex items-center justify-between mb-6">
         <div>
           <h3 className="text-lg font-semibold text-foreground">Resumo Financeiro</h3>

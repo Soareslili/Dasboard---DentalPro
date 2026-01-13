@@ -31,7 +31,7 @@ export const Sidebar = () => {
             <Activity className="w-6 h-6 text-primary-foreground" />
           </div>
           <div>
-            <h1 className="text-lg font-bold text-clinical-dark">DentalPro</h1>
+            <h1 className="text-lg font-bold text-clinical-blue-dark">DentalPro</h1>
             <p className="text-xs text-muted-foreground">Gestão Odontológica</p>
           </div>
         </div>

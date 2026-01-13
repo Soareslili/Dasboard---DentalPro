@@ -21,7 +21,7 @@ export const MetricCard = ({ title, value, icon: Icon, trend, variant = "default
   };
 
   return (
-    <Card className="p-6 card-shadow hover:shadow-lg transition-all">
+    <Card className="p-6 border border-border hover:shadow-lg transition-all">
       <div className="flex items-start justify-between">
         <div className="flex-1">
           <p className="text-sm font-medium text-muted-foreground mb-1">{title}</p>

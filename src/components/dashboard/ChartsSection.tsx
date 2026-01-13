@@ -42,7 +42,7 @@ export const ChartsSection = () => {
 
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
       {/* Monthly Patients Flow */}
-      <Card className="p-6 card-shadow">
+      <Card className="p-6 border border-border">
         <h3 className="text-lg font-semibold text-foreground mb-4">
           Fluxo Mensal de Pacientes
         </h3>
@@ -82,7 +82,7 @@ export const ChartsSection = () => {
       </Card>
 
       {/* Plan Distribution */}
-      <Card className="p-6 card-shadow">
+      <Card className="p-6 border border-border">
         <h3 className="text-lg font-semibold text-foreground mb-4">Distribuição por Tipo de Plano</h3>
         <ResponsiveContainer width="100%" height={300}>
           <PieChart>
@@ -107,7 +107,7 @@ export const ChartsSection = () => {
 
       {/* Most Performed Treatments */}
 
-      <Card className="p-6 card-shadow lg:col-span-2">
+      <Card className="p-6 border border-border lg:col-span-2">
         <h3 className="text-lg font-semibold text-foreground mb-4">Tratamentos Mais Realizados</h3>
         <ResponsiveContainer width="100%" height={300}>
           <BarChart data={treatmentsData}>
