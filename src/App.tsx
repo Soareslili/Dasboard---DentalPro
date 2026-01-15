@@ -11,6 +11,8 @@ import Financeiro from "./pages/Financeiro";
 import NotFound from "./pages/NotFound";
 import Estoque from "./pages/Estoque";
 import Dentistas from "./pages/Dentistas";
+import Configuracoes from "./pages/Configuracoes";
+import Tratamentos from "./pages/Tratamentos";
 
 const queryClient = new QueryClient();
 
@@ -27,6 +29,8 @@ const App = () => (
         <Route path="/financeiro" element={<Financeiro />} />
         <Route path="/estoque" element={<Estoque />} />
         <Route path="/dentistas" element={<Dentistas />} />
+          <Route path="/tratamentos" element={<Tratamentos />} />
+          <Route path="/configuracoes" element={<Configuracoes />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
 

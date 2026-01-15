@@ -14,6 +14,16 @@ import { useToast } from "../hooks/use-toast";
 import { format, addDays, startOfWeek, isSameDay } from "date-fns";
 import { ptBR } from "date-fns/locale";
 
+
+
+
+const shortPtBr = {
+  ...ptBR,
+  localize: {
+    ...ptBR.localize,
+    day: (n: number) => ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"][n],
+  },
+};
 interface Appointment {
   id: number;
   patientName: string;
@@ -183,13 +193,13 @@ const Consultas = () => {
   });
 
   const filteredAppointments = mockAppointments.filter((apt) => {
-    const matchesDate = viewMode === "day" 
+    const matchesDate = viewMode === "day"
       ? isSameDay(apt.date, selectedDate)
       : apt.date >= startOfWeek(selectedDate) && apt.date <= addDays(startOfWeek(selectedDate), 6);
     const matchesDentist = filterDentist === "all" || apt.dentist === filterDentist;
     const matchesStatus = filterStatus === "all" || apt.status === filterStatus;
     const matchesSearch = apt.patientName.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                         apt.treatment.toLowerCase().includes(searchTerm.toLowerCase());
+      apt.treatment.toLowerCase().includes(searchTerm.toLowerCase());
     return matchesDate && matchesDentist && matchesStatus && matchesSearch;
   });
 
@@ -231,7 +241,7 @@ const Consultas = () => {
   return (
     <div className="flex min-h-screen bg-background">
       <Sidebar />
-      
+
       <main className="flex-1 p-6 lg:p-8 overflow-auto">
         {/* Header */}
         <header className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
@@ -243,12 +253,12 @@ const Consultas = () => {
               Gerencie a agenda e agendamentos da clínica
             </p>
           </div>
-          
+
           <div className="flex items-center gap-4">
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-              <Input 
-                placeholder="Buscar paciente ou tratamento..." 
+              <Input
+                placeholder="Buscar paciente ou tratamento..."
                 className="pl-10 w-80 bg-card"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
@@ -276,15 +286,15 @@ const Consultas = () => {
                       id="patient"
                       placeholder="Nome do paciente"
                       value={newAppointment.patientName}
-                      onChange={(e) => setNewAppointment({...newAppointment, patientName: e.target.value})}
+                      onChange={(e) => setNewAppointment({ ...newAppointment, patientName: e.target.value })}
                     />
                   </div>
                   <div className="grid grid-cols-2 gap-4">
                     <div className="grid gap-2">
                       <Label htmlFor="dentist">Dentista *</Label>
-                      <Select 
-                        value={newAppointment.dentist} 
-                        onValueChange={(value) => setNewAppointment({...newAppointment, dentist: value})}
+                      <Select
+                        value={newAppointment.dentist}
+                        onValueChange={(value) => setNewAppointment({ ...newAppointment, dentist: value })}
                       >
                         <SelectTrigger>
                           <SelectValue placeholder="Selecione" />
@@ -298,9 +308,9 @@ const Consultas = () => {
                     </div>
                     <div className="grid gap-2">
                       <Label htmlFor="treatment">Tratamento *</Label>
-                      <Select 
-                        value={newAppointment.treatment} 
-                        onValueChange={(value) => setNewAppointment({...newAppointment, treatment: value})}
+                      <Select
+                        value={newAppointment.treatment}
+                        onValueChange={(value) => setNewAppointment({ ...newAppointment, treatment: value })}
                       >
                         <SelectTrigger>
                           <SelectValue placeholder="Selecione" />
@@ -316,8 +326,8 @@ const Consultas = () => {
                   <div className="grid grid-cols-2 gap-4">
                     <div className="grid gap-2">
                       <Label>Data *</Label>
-                      <Button 
-                        variant="outline" 
+                      <Button
+                        variant="outline"
                         className="justify-start text-left font-normal"
                       >
                         <CalendarIcon className="mr-2 h-4 w-4" />
@@ -326,9 +336,9 @@ const Consultas = () => {
                     </div>
                     <div className="grid gap-2">
                       <Label htmlFor="time">Horário *</Label>
-                      <Select 
-                        value={newAppointment.time} 
-                        onValueChange={(value) => setNewAppointment({...newAppointment, time: value})}
+                      <Select
+                        value={newAppointment.time}
+                        onValueChange={(value) => setNewAppointment({ ...newAppointment, time: value })}
                       >
                         <SelectTrigger>
                           <SelectValue placeholder="Selecione" />
@@ -343,9 +353,9 @@ const Consultas = () => {
                   </div>
                   <div className="grid gap-2">
                     <Label htmlFor="duration">Duração (minutos)</Label>
-                    <Select 
-                      value={newAppointment.duration.toString()} 
-                      onValueChange={(value) => setNewAppointment({...newAppointment, duration: parseInt(value)})}
+                    <Select
+                      value={newAppointment.duration.toString()}
+                      onValueChange={(value) => setNewAppointment({ ...newAppointment, duration: parseInt(value) })}
                     >
                       <SelectTrigger>
                         <SelectValue />
@@ -365,7 +375,7 @@ const Consultas = () => {
                       id="notes"
                       placeholder="Notas adicionais..."
                       value={newAppointment.notes}
-                      onChange={(e) => setNewAppointment({...newAppointment, notes: e.target.value})}
+                      onChange={(e) => setNewAppointment({ ...newAppointment, notes: e.target.value })}
                     />
                   </div>
                 </div>
@@ -442,14 +452,14 @@ const Consultas = () => {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
           {/* Calendar Sidebar */}
           <div className="lg:col-span-1 space-y-4">
-            <Card className="bg-card border-border">
-              <CardContent className="p-4">
+            <Card className="bg-card border-border w-full">
+             <CardContent className="p-4 w-full overflow-hidden">
                 <Calendar
                   mode="single"
                   selected={selectedDate}
                   onSelect={(date) => date && setSelectedDate(date)}
-                  locale={ptBR}
-                  className="rounded-md"
+                  locale={shortPtBr}
+                  className="w-full"
                 />
               </CardContent>
             </Card>
@@ -552,11 +562,10 @@ const Consultas = () => {
                     {appointmentsByTime.map((apt) => (
                       <div
                         key={apt.id}
-                        className={`p-4 rounded-xl border transition-all hover:shadow-md cursor-pointer ${
-                          apt.status === "cancelled" 
-                            ? "bg-muted/50 border-border opacity-60" 
-                            : "bg-background border-border hover:border-primary/30"
-                        }`}
+                        className={`p-4 rounded-xl border transition-all hover:shadow-md cursor-pointer ${apt.status === "cancelled"
+                          ? "bg-muted/50 border-border opacity-60"
+                          : "bg-background border-border hover:border-primary/30"
+                          }`}
                       >
                         <div className="flex items-start justify-between gap-4">
                           <div className="flex items-start gap-4">
