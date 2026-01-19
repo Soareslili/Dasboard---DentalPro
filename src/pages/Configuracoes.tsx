@@ -206,7 +206,7 @@ export default function Configuracoes() {
             <TabsContent value="clinic" className="space-y-6">
               <div className="grid gap-6 md:grid-cols-2">
                 {/* Basic Info */}
-                <Card>
+                <Card className="border-border">
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
                       <Building2 className="h-5 w-5 text-primary" />
@@ -261,7 +261,7 @@ export default function Configuracoes() {
                 </Card>
 
                 {/* Contact Info */}
-                <Card>
+                <Card className="border-border">
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
                       <Phone className="h-5 w-5 text-primary" />
@@ -336,7 +336,7 @@ export default function Configuracoes() {
                 </Card>
 
                 {/* Address */}
-                <Card className="md:col-span-2">
+                <Card className="md:col-span-2 border-border">
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
                       <MapPin className="h-5 w-5 text-primary" />

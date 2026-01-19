@@ -13,7 +13,6 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "../components/ui/tabs"
 import { 
   Search, 
   Plus, 
-  FileText, 
   Clock, 
   DollarSign, 
   Stethoscope,
@@ -23,7 +22,6 @@ import {
   Download,
   Eye,
   Tag,
-  TrendingUp,
   Activity
 } from "lucide-react";
 import { toast } from "sonner";
@@ -312,9 +310,8 @@ export default function Tratamentos() {
   })).filter(c => c.quantidade > 0);
 
   return (
-    <div className="flex min-h-screen bg-background">
+    <div className="w-full flex mr-50 bg-background">
       <Sidebar />
-      
       <main className="flex-1 p-8 ml-64">
         <div className="max-w-7xl mx-auto">
           {/* Header */}
@@ -438,7 +435,7 @@ export default function Tratamentos() {
 
           {/* KPIs */}
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
-            <Card>
+            <Card className="border border-border">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
@@ -451,7 +448,7 @@ export default function Tratamentos() {
                 </div>
               </CardContent>
             </Card>
-            <Card>
+            <Card className="border border-border">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
@@ -464,7 +461,7 @@ export default function Tratamentos() {
                 </div>
               </CardContent>
             </Card>
-            <Card>
+            <Card className=  " border border-border">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
@@ -477,7 +474,7 @@ export default function Tratamentos() {
                 </div>
               </CardContent>
             </Card>
-            <Card>
+            <Card className="border border-border">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
@@ -501,7 +498,7 @@ export default function Tratamentos() {
 
             {/* Lista de Tratamentos */}
             <TabsContent value="lista">
-              <Card>
+              <Card className="border border-border">
                 <CardHeader>
                   <div className="flex items-center justify-between">
                     <CardTitle>Procedimentos Cadastrados</CardTitle>

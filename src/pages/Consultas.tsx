@@ -5,7 +5,7 @@ import { Button } from "../components/ui/button";
 import { Input } from "../components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
 import { Badge } from "../components/ui/badge";
-import { Calendar } from "../components/ui/calendar";
+import { CalendarMini } from "../components/ui/CalendarMini";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../components/ui/select";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "../components/ui/dialog";
 import { Label } from "../components/ui/label";
@@ -21,9 +21,12 @@ const shortPtBr = {
   ...ptBR,
   localize: {
     ...ptBR.localize,
-    day: (n: number) => ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"][n],
+    day: (n: number) =>
+      ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"][n],
   },
 };
+
+
 interface Appointment {
   id: number;
   patientName: string;
@@ -453,16 +456,15 @@ const Consultas = () => {
           {/* Calendar Sidebar */}
           <div className="lg:col-span-1 space-y-4">
             <Card className="bg-card border-border w-full">
-             <CardContent className="p-4 w-full overflow-hidden">
-                <Calendar
-                  mode="single"
-                  selected={selectedDate}
-                  onSelect={(date) => date && setSelectedDate(date)}
-                  locale={shortPtBr}
-                  className="w-full"
+              <CardContent className="p-4 w-full">
+                <CalendarMini
+                  selectedDate={selectedDate}
+                  onSelect={setSelectedDate}
                 />
               </CardContent>
             </Card>
+
+
 
             {/* Filters */}
             <Card className="bg-card border-border">

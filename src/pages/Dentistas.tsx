@@ -10,7 +10,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from 
 import { Label } from "../components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../components/ui/select";
 import { Checkbox } from "../components/ui/checkbox";
-import { Calendar } from "../components/ui/calendar";
+import { CalendarMini } from "../components/ui/CalendarMini";
 import { Progress } from "../components/ui/progress";
 import { 
   Search, 
@@ -298,7 +298,7 @@ const Dentistas = () => {
 
         {/* KPI Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-          <Card>
+          <Card className="border border-border">
             <CardContent className="p-4">
               <div className="flex items-center justify-between">
                 <div>
@@ -312,7 +312,7 @@ const Dentistas = () => {
             </CardContent>
           </Card>
 
-          <Card>
+          <Card className="border border-border">
             <CardContent className="p-4">
               <div className="flex items-center justify-between">
                 <div>
@@ -326,7 +326,7 @@ const Dentistas = () => {
             </CardContent>
           </Card>
 
-          <Card>
+          <Card className="border border-border">
             <CardContent className="p-4">
               <div className="flex items-center justify-between">
                 <div>
@@ -340,7 +340,7 @@ const Dentistas = () => {
             </CardContent>
           </Card>
 
-          <Card>
+          <Card className="border border-border">
             <CardContent className="p-4">
               <div className="flex items-center justify-between">
                 <div>
@@ -366,7 +366,7 @@ const Dentistas = () => {
           {/* Tab: Profissionais */}
           <TabsContent value="dentistas" className="space-y-4">
             {/* Filters */}
-            <Card>
+            <Card className="border border-border">
               <CardContent className="p-4">
                 <div className="flex flex-col md:flex-row gap-4">
                   <div className="relative flex-1">
@@ -498,7 +498,7 @@ const Dentistas = () => {
             {/* Dentists Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {filteredDentists.map(dentist => (
-                <Card key={dentist.id} className="hover:shadow-md transition-shadow">
+                <Card key={dentist.id} className=" border border-border hover:shadow-md transition-shadow">
                   <CardContent className="p-4">
                     <div className="flex items-start justify-between mb-4">
                       <div className="flex items-center gap-3">
@@ -582,7 +582,7 @@ const Dentistas = () => {
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <Calendar
+                  <CalendarMini 
                     mode="single"
                     selected={selectedDate}
                     onSelect={setSelectedDate}
