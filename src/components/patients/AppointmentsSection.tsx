@@ -36,7 +36,6 @@ export const AppointmentsSection = ({ appointments }: AppointmentsSectionProps) 
         </Button>
       </div>
 
-      {/* Upcoming Appointments */}
       {upcomingAppointments.length > 0 && (
         <div>
           <h4 className="text-sm font-medium text-muted-foreground mb-3 uppercase tracking-wider">
@@ -82,7 +81,7 @@ export const AppointmentsSection = ({ appointments }: AppointmentsSectionProps) 
         </div>
       )}
 
-      {/* Past Appointments */}
+   
       {pastAppointments.length > 0 && (
         <div>
           <h4 className="text-sm font-medium text-muted-foreground mb-3 uppercase tracking-wider">

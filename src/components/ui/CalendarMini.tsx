@@ -20,7 +20,7 @@ export function CalendarMini({ selectedDate, onSelect }: CalendarMiniProps) {
         {format(selectedDate, "MMMM yyyy", { locale: ptBR })}
       </h3>
 
-      {/* Cabeçalho dos dias */}
+   
       <div className="grid grid-cols-7 text-center text-xs font-medium text-muted-foreground mb-2">
         <span>Dom</span>
         <span>Seg</span>
@@ -31,9 +31,9 @@ export function CalendarMini({ selectedDate, onSelect }: CalendarMiniProps) {
         <span>Sáb</span>
       </div>
 
-      {/* Grid do calendário */}
+    
       <div className="grid grid-cols-7 gap-1">
-        {/* Espaços vazios antes do primeiro dia */}
+       
         {Array.from({ length: firstDayWeek }).map((_, i) => (
           <div key={`empty-${i}`} className="h-9" />
         ))}

@@ -186,7 +186,7 @@ const Pacientes = () => {
       <Sidebar />
       
       <main className="flex-1 p-6 lg:p-8 overflow-auto">
-        {/* Header */}
+      
         <header className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
           <div>
             <h1 className="text-2xl lg:text-3xl font-bold text-foreground">
@@ -221,9 +221,9 @@ const Pacientes = () => {
           </div>
         </header>
 
-        {/* Content */}
+      
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 ">
-          {/* Patients List */}
+       
           <div className="lg:col-span-1 border border-border">
             <PatientsList
               patients={filteredPatients}
@@ -232,7 +232,7 @@ const Pacientes = () => {
             />
           </div>
 
-          {/* Patient Detail */}
+        
           <div className="lg:col-span-2 border border-border">
             {selectedPatient ? (
               <PatientDetail patient={selectedPatient} />
@@ -254,11 +254,11 @@ const Pacientes = () => {
           </div>
         </div>
 
-        {/* Patient Form Dialog */}
+      
         <PatientFormDialog open={isFormOpen} onOpenChange={setIsFormOpen} />
       </main>
 
-      {/* Floating Action Button */}
+   
       <Button
         className="fixed bottom-6 right-6 h-14 w-14 rounded-full shadow-lg lg:hidden"
         size="icon"

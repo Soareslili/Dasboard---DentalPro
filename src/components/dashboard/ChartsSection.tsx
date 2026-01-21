@@ -41,7 +41,7 @@ export const ChartsSection = () => {
   return (
 
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-      {/* Monthly Patients Flow */}
+     
       <Card className="p-6 border border-border">
         <h3 className="text-lg font-semibold text-foreground mb-4">
           Fluxo Mensal de Pacientes
@@ -81,7 +81,7 @@ export const ChartsSection = () => {
         </ResponsiveContainer>
       </Card>
 
-      {/* Plan Distribution */}
+   
       <Card className="p-6 border border-border">
         <h3 className="text-lg font-semibold text-foreground mb-4">Distribuição por Tipo de Plano</h3>
         <ResponsiveContainer width="100%" height={300}>
@@ -105,7 +105,7 @@ export const ChartsSection = () => {
         </ResponsiveContainer>
       </Card>
 
-      {/* Most Performed Treatments */}
+  
 
       <Card className="p-6 border border-border lg:col-span-2">
         <h3 className="text-lg font-semibold text-foreground mb-4">Tratamentos Mais Realizados</h3>

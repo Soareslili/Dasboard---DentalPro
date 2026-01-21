@@ -148,7 +148,7 @@ const Financeiro = () => {
       <Sidebar />
       
       <main className="flex-1 p-6 lg:p-8 overflow-auto">
-        {/* Header */}
+       
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
           <div>
             <h1 className="text-2xl lg:text-3xl font-bold text-foreground">Financeiro</h1>
@@ -173,7 +173,7 @@ const Financeiro = () => {
           </div>
         </div>
 
-        {/* KPI Cards */}
+      
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
           <Card className="card-shadow border-0">
             <CardContent className="p-6">
@@ -252,9 +252,9 @@ const Financeiro = () => {
           </Card>
         </div>
 
-        {/* Charts Row */}
+       
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
-          {/* Revenue Chart */}
+       
           <Card className="card-shadow border-0 lg:col-span-2">
             <CardHeader className="flex flex-row items-center justify-between pb-2">
               <CardTitle className="text-lg font-semibold">Faturamento Mensal</CardTitle>
@@ -297,7 +297,7 @@ const Financeiro = () => {
             </CardContent>
           </Card>
 
-          {/* Payment Distribution */}
+      
           <Card className="card-shadow border-0">
             <CardHeader className="pb-2">
               <CardTitle className="text-lg font-semibold">Distribuição por Tipo</CardTitle>
@@ -335,7 +335,7 @@ const Financeiro = () => {
           </Card>
         </div>
 
-        {/* Treatment Revenue Chart */}
+     
         <Card className="card-shadow border-0 mb-8">
           <CardHeader className="flex flex-row items-center justify-between pb-2">
             <CardTitle className="text-lg font-semibold">Receita por Tratamento</CardTitle>
@@ -366,7 +366,7 @@ const Financeiro = () => {
           </CardContent>
         </Card>
 
-        {/* Tabs Section */}
+      
         <Tabs defaultValue="pending" className="space-y-6">
           <TabsList className="bg-card border">
             <TabsTrigger value="pending" className="gap-2">
@@ -383,7 +383,7 @@ const Financeiro = () => {
             </TabsTrigger>
           </TabsList>
 
-          {/* Pending Payments Tab */}
+         
           <TabsContent value="pending">
             <Card className="card-shadow border-0">
               <CardHeader className="pb-4">
@@ -472,7 +472,7 @@ const Financeiro = () => {
             </Card>
           </TabsContent>
 
-          {/* Recent Transactions Tab */}
+         
           <TabsContent value="transactions">
             <Card className="card-shadow border-0">
               <CardHeader className="flex flex-row items-center justify-between pb-4">
@@ -517,7 +517,7 @@ const Financeiro = () => {
             </Card>
           </TabsContent>
 
-          {/* Invoices Tab */}
+       
           <TabsContent value="invoices">
             <Card className="card-shadow border-0">
               <CardHeader className="flex flex-row items-center justify-between pb-4">

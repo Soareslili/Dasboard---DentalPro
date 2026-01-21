@@ -271,7 +271,7 @@ const Estoque = () => {
       <Sidebar />
       
       <main className="flex-1 p-8">
-        {/* Header */}
+      
         <div className="flex items-center justify-between mb-8">
           <div>
             <h1 className="text-3xl font-bold text-foreground">Estoque</h1>
@@ -364,7 +364,7 @@ const Estoque = () => {
           </div>
         </div>
 
-        {/* KPI Cards */}
+        
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
           <Card className="border-l-4  border border-border border-l-primary">
             <CardContent className="p-6">
@@ -439,7 +439,7 @@ const Estoque = () => {
           </Card>
         </div>
 
-        {/* Low Stock Alerts */}
+   
         {lowStockItems.length > 0 && (
           <Card className="mb-8 border-amber-500/50 bg-amber-500/5">
             <CardHeader className="pb-3">
@@ -465,7 +465,7 @@ const Estoque = () => {
           </Card>
         )}
 
-        {/* Main Content */}
+       
         <Tabs defaultValue="materials" className="space-y-6">
           <TabsList>
             <TabsTrigger value="materials" className="gap-2">
@@ -478,7 +478,7 @@ const Estoque = () => {
             </TabsTrigger>
           </TabsList>
 
-          {/* Materials Tab */}
+       
           <TabsContent value="materials">
             <Card className="border border-border ">
               <CardHeader>
@@ -597,7 +597,7 @@ const Estoque = () => {
             </Card>
           </TabsContent>
 
-          {/* Purchases History Tab */}
+        
           <TabsContent value="purchases">
             <Card>
               <CardHeader>
@@ -655,7 +655,7 @@ const Estoque = () => {
           </TabsContent>
         </Tabs>
 
-        {/* Add Stock Dialog */}
+      
         <Dialog open={isAddStockOpen} onOpenChange={setIsAddStockOpen}>
           <DialogContent className="max-w-md">
             <DialogHeader>

@@ -5,31 +5,31 @@
 @theme {
 
 
-  --color-background: #F4F7FB;        /* hsl(216,33%,97%) */
---color-foreground: #1F3B75;        /* hsl(224,63%,33%) */
+  --color-background: #F4F7FB;     
+--color-foreground: #1F3B75;        
 
---color-card: #FFFFFF;              /* hsl(0,0%,100%) */
+--color-card: #FFFFFF;              
 --color-card-foreground: #1F3B75;
 
 --color-popover: #FFFFFF;
 --color-popover-foreground: #1F3B75;
 
---color-primary: #3EA7FF;           /* hsl(212,100%,62%) */
+--color-primary: #3EA7FF;          
 --color-primary-foreground: #FFFFFF;
 
 --color-secondary: #F4F7FB;
 --color-secondary-foreground: #1F3B75;
 
---color-muted: #EEF2F6;             /* hsl(216,20%,95%) */
---color-muted-foreground: #6B7A99;  /* hsl(224,20%,50%) */
+--color-muted: #EEF2F6;            
+--color-muted-foreground: #6B7A99;  
 
---color-accent: #2ECB71;            /* hsl(145,63%,49%) */
+--color-accent: #2ECB71;           
 --color-accent-foreground: #FFFFFF;
 
---color-destructive: #F03A36;       /* hsl(0,84%,60%) */
+--color-destructive: #F03A36;      
 --color-destructive-foreground: #FFFFFF;
 
---color-border: #E3E7ED;            /* hsl(220,13%,91%) */
+--color-border: #E3E7ED;           
 --color-input: #E3E7ED;
 --color-ring: #3EA7FF;
 
@@ -39,7 +39,7 @@
 --color-clinical-blue-dark: #1F3B75;
 --color-linical-blue-light: #3EA7FF;
 --color-clinical-success: #2ECB71;
---color-clinical-warning: #F4A623;  /* hsl(38,92%,50%) */
+--color-clinical-warning: #F4A623; 
 --color-clinical-bg: #F4F7FB;
 
 /* Sidebar */
@@ -56,10 +56,10 @@
   }
 
   .dark {
-  --color-background: #0F1C33;         /* hsl(224,63%,10%) */
---color-foreground: #FAFAFA;        /* hsl(0,0%,98%) */
+  --color-background: #0F1C33;        
+--color-foreground: #FAFAFA;        
 
---color-card: #1B2A44;               /* hsl(224,50%,15%) */
+--color-card: #1B2A44;              
 --color-card-foreground: #FAFAFA;
 
 --color-popover: #1B2A44;
@@ -68,11 +68,11 @@
 --color-primary: #3EA7FF;
 --color-primary-foreground: #FFFFFF;
 
---color-secondary: #243554;          /* hsl(224,50%,20%) */
+--color-secondary: #243554;        
 --color-secondary-foreground: #FAFAFA;
 
 --color-muted: #243554;
---color-muted-foreground: #AAB3C5;   /* hsl(220,10%,70%) */
+--color-muted-foreground: #AAB3C5;  
 
 --color-accent: #2ECB71;
 --color-accent-foreground: #FFFFFF;
@@ -80,9 +80,10 @@
 --color-destructive: #F03A36;
 --color-destructive-foreground: #FFFFFF;
 
---color-border: #2F3E5C;             /* hsl(224,40%,25%) */
+--color-border: #2F3E5C;            
 --color-input: #2F3E5C;
 --color-ring: #3EA7FF;
+
 
 /* Clinical */
 --color-clinical-blue-dark: #1F3B75;
@@ -90,6 +91,7 @@
 --color-clinical-success: #2ECB71;
 --color-clinical-warning: #F4A623;
 --color-clinical-bg: #0F1C33;
+
 
 /* Sidebar */
 --color-sidebar-background: #1B2A44;
@@ -102,3 +104,4 @@
 --color-sidebar-ring: #3EA7FF;
 
   }
+

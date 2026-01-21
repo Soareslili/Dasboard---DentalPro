@@ -74,7 +74,7 @@ export const DocumentsSection = ({ documents }: DocumentsSectionProps) => {
         </Button>
       </div>
 
-      {/* Drop Zone */}
+     
       <div
         onDragOver={handleDragOver}
         onDragLeave={handleDragLeave}
@@ -97,7 +97,7 @@ export const DocumentsSection = ({ documents }: DocumentsSectionProps) => {
         </p>
       </div>
 
-      {/* Documents Grid */}
+  
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {documents.map((doc) => {
           const config = typeConfig[doc.type];

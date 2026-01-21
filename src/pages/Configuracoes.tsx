@@ -155,7 +155,7 @@ export default function Configuracoes() {
       <Sidebar />
       <main className="flex-1 p-6 overflow-auto">
         <div className="max-w-6xl mx-auto space-y-6">
-          {/* Header */}
+        
           <div className="flex items-center justify-between">
             <div>
               <h1 className="text-3xl font-bold text-foreground flex items-center gap-2">
@@ -173,7 +173,7 @@ export default function Configuracoes() {
             </Button>
           </div>
 
-          {/* Tabs */}
+      
           <Tabs defaultValue="clinic" className="space-y-6">
             <TabsList className="grid w-full grid-cols-2 md:grid-cols-6 h-auto gap-2 bg-transparent p-0">
               <TabsTrigger value="clinic" className="gap-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
@@ -202,10 +202,10 @@ export default function Configuracoes() {
               </TabsTrigger>
             </TabsList>
 
-            {/* Clinic Tab */}
+           
             <TabsContent value="clinic" className="space-y-6">
               <div className="grid gap-6 md:grid-cols-2">
-                {/* Basic Info */}
+            
                 <Card className="border-border">
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
@@ -260,7 +260,7 @@ export default function Configuracoes() {
                   </CardContent>
                 </Card>
 
-                {/* Contact Info */}
+              
                 <Card className="border-border">
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
@@ -335,7 +335,7 @@ export default function Configuracoes() {
                   </CardContent>
                 </Card>
 
-                {/* Address */}
+              
                 <Card className="md:col-span-2 border-border">
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
@@ -412,7 +412,7 @@ export default function Configuracoes() {
               </div>
             </TabsContent>
 
-            {/* Business Hours Tab */}
+        
             <TabsContent value="hours" className="space-y-6">
               <Card>
                 <CardHeader>
@@ -511,7 +511,7 @@ export default function Configuracoes() {
               </Card>
             </TabsContent>
 
-            {/* Notifications Tab */}
+      
             <TabsContent value="notifications" className="space-y-6">
               <div className="grid gap-6 md:grid-cols-2">
                 <Card>
@@ -686,7 +686,7 @@ export default function Configuracoes() {
               </div>
             </TabsContent>
 
-            {/* System Tab */}
+          
             <TabsContent value="system" className="space-y-6">
               <div className="grid gap-6 md:grid-cols-2">
                 <Card>
@@ -861,7 +861,7 @@ export default function Configuracoes() {
               </div>
             </TabsContent>
 
-            {/* Payments Tab */}
+         
             <TabsContent value="payments" className="space-y-6">
               <div className="grid gap-6 md:grid-cols-2">
                 <Card>
@@ -993,7 +993,7 @@ export default function Configuracoes() {
               </div>
             </TabsContent>
 
-            {/* Team Tab */}
+       
             <TabsContent value="team" className="space-y-6">
               <Card>
                 <CardHeader>

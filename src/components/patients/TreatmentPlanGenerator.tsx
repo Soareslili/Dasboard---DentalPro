@@ -76,7 +76,7 @@ export const TreatmentPlanGenerator = ({ patient }: TreatmentPlanGeneratorProps)
         </div>
       </div>
 
-      {/* Summary Cards */}
+    
       <div className="grid grid-cols-3 gap-4">
         <Card className="p-4 bg-gradient-to-br from-primary/10 to-primary/5">
           <div className="flex items-center gap-3">
@@ -115,7 +115,7 @@ export const TreatmentPlanGenerator = ({ patient }: TreatmentPlanGeneratorProps)
         </Card>
       </div>
 
-      {/* Treatments List */}
+    
       <div className="space-y-3">
         <h4 className="text-sm font-medium text-muted-foreground uppercase tracking-wider">
           Procedimentos Sugeridos
@@ -158,7 +158,7 @@ export const TreatmentPlanGenerator = ({ patient }: TreatmentPlanGeneratorProps)
         ))}
       </div>
 
-      {/* Actions */}
+    
       <div className="flex items-center justify-between pt-4 border-t border-border">
         <div>
           <p className="text-sm text-muted-foreground">Total do plano</p>
@@ -186,7 +186,6 @@ export const TreatmentPlanGenerator = ({ patient }: TreatmentPlanGeneratorProps)
         </div>
       </div>
 
-      {/* Digital Signature Placeholder */}
       <Card className="p-6 border-dashed">
         <div className="text-center">
           <div className="w-12 h-12 rounded-full bg-muted flex items-center justify-center mx-auto mb-3">

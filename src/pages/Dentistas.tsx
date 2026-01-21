@@ -191,7 +191,6 @@ const Dentistas = () => {
   const [isDetailDialogOpen, setIsDetailDialogOpen] = useState(false);
   const { toast } = useToast();
 
-  // Form state for new dentist
   const [newDentist, setNewDentist] = useState({
     name: "",
     cro: "",
@@ -290,13 +289,13 @@ const Dentistas = () => {
       <Sidebar />
       
       <main className="flex-1 p-4 md:p-6 overflow-auto">
-        {/* Header */}
+      
         <div className="mb-6">
           <h1 className="text-2xl md:text-3xl font-bold text-foreground">Dentistas</h1>
           <p className="text-muted-foreground">Gerencie profissionais, agendas e comissões</p>
         </div>
 
-        {/* KPI Cards */}
+    
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
           <Card className="border border-border">
             <CardContent className="p-4">
@@ -355,7 +354,6 @@ const Dentistas = () => {
           </Card>
         </div>
 
-        {/* Tabs */}
         <Tabs defaultValue="dentistas" className="space-y-4">
           <TabsList className="grid w-full grid-cols-3 lg:w-auto lg:inline-grid">
             <TabsTrigger value="dentistas">Profissionais</TabsTrigger>
@@ -363,9 +361,9 @@ const Dentistas = () => {
             <TabsTrigger value="comissoes">Comissões</TabsTrigger>
           </TabsList>
 
-          {/* Tab: Profissionais */}
+         
           <TabsContent value="dentistas" className="space-y-4">
-            {/* Filters */}
+           
             <Card className="border border-border">
               <CardContent className="p-4">
                 <div className="flex flex-col md:flex-row gap-4">
@@ -495,7 +493,7 @@ const Dentistas = () => {
               </CardContent>
             </Card>
 
-            {/* Dentists Grid */}
+         
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {filteredDentists.map(dentist => (
                 <Card key={dentist.id} className=" border border-border hover:shadow-md transition-shadow">
@@ -571,7 +569,7 @@ const Dentistas = () => {
             </div>
           </TabsContent>
 
-          {/* Tab: Agenda */}
+          
           <TabsContent value="agenda" className="space-y-4">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
               <Card className="lg:col-span-1">
@@ -637,7 +635,7 @@ const Dentistas = () => {
               </Card>
             </div>
 
-            {/* Availability by Dentist */}
+           
             <Card>
               <CardHeader>
                 <CardTitle className="text-lg">Disponibilidade por Dentista</CardTitle>
@@ -662,9 +660,9 @@ const Dentistas = () => {
             </Card>
           </TabsContent>
 
-          {/* Tab: Comissões */}
+        
           <TabsContent value="comissoes" className="space-y-4">
-            {/* Commission Summary by Dentist */}
+         
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {mockDentists.filter(d => d.status === "ativo").map(dentist => {
                 const dentistCommissions = mockCommissions.filter(c => c.dentistId === dentist.id);
@@ -699,7 +697,7 @@ const Dentistas = () => {
               })}
             </div>
 
-            {/* Commissions Table */}
+          
             <Card>
               <CardHeader>
                 <CardTitle className="text-lg">Histórico de Comissões</CardTitle>
@@ -758,7 +756,6 @@ const Dentistas = () => {
           </TabsContent>
         </Tabs>
 
-        {/* Detail Dialog */}
         <Dialog open={isDetailDialogOpen} onOpenChange={setIsDetailDialogOpen}>
           <DialogContent className="max-w-2xl">
             <DialogHeader>

@@ -58,7 +58,6 @@ export const TreatmentTimeline = ({ treatments }: TreatmentTimelineProps) => {
                 <div className="absolute left-5 top-12 w-0.5 h-[calc(100%-24px)] bg-border" />
               )}
 
-              {/* Icon Circle */}
               <div className={cn(
                 "relative z-10 flex items-center justify-center w-10 h-10 rounded-full shrink-0",
                 treatment.status === "completed" ? "bg-clinical-success/20" :
@@ -71,7 +70,7 @@ export const TreatmentTimeline = ({ treatments }: TreatmentTimelineProps) => {
                 )} />
               </div>
 
-              {/* Content */}
+           
               <div className="flex-1 bg-card border border-border rounded-xl p-4 hover:shadow-md transition-shadow">
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">

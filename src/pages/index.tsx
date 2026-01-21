@@ -15,7 +15,7 @@ const Index = () => {
       
       <main className="flex-1 overflow-auto">
         <div className="p-8 space-y-8">
-          {/* Header */}
+       
           <div className="flex items-center justify-between">
             <div>
               <h1 className="text-3xl font-bold text-clinical-dark mb-2">Dashboard</h1>
@@ -29,7 +29,7 @@ const Index = () => {
             </Button>
           </div>
 
-          {/* Metrics Grid */}
+        
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
             <MetricCard
               title="Pacientes Ativos"
@@ -64,10 +64,10 @@ const Index = () => {
             />
           </div>
 
-          {/* Charts Section */}
+       
           <ChartsSection />
 
-          {/* Appointments & Financial Summary */}
+     
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <div className="lg:col-span-2">
               <AppointmentsTable />
@@ -77,10 +77,10 @@ const Index = () => {
             </div>
           </div>
 
-          {/* Patients Table */}
+       
           <PatientsTable />
 
-          {/* Dentist Performance */}
+        
           <DentistPerformance />
         </div>
       </main>

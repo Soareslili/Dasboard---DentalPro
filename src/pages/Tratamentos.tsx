@@ -314,7 +314,7 @@ export default function Tratamentos() {
       <Sidebar />
       <main className="flex-1 p-8 ml-64">
         <div className="max-w-7xl mx-auto">
-          {/* Header */}
+        
           <div className="flex items-center justify-between mb-8">
             <div>
               <h1 className="text-3xl font-bold text-foreground">Tratamentos</h1>
@@ -433,7 +433,7 @@ export default function Tratamentos() {
             </div>
           </div>
 
-          {/* KPIs */}
+       
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
             <Card className="border border-border">
               <CardContent className="p-6">
@@ -496,7 +496,7 @@ export default function Tratamentos() {
               <TabsTrigger value="precos">Tabela de Preços</TabsTrigger>
             </TabsList>
 
-            {/* Lista de Tratamentos */}
+         
             <TabsContent value="lista">
               <Card className="border border-border">
                 <CardHeader>
@@ -613,7 +613,7 @@ export default function Tratamentos() {
               </Card>
             </TabsContent>
 
-            {/* Por Categoria */}
+         
             <TabsContent value="categorias">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {tratamentosPorCategoria.map((categoria) => (
@@ -648,7 +648,7 @@ export default function Tratamentos() {
               </div>
             </TabsContent>
 
-            {/* Tabela de Preços */}
+         
             <TabsContent value="precos">
               <Card>
                 <CardHeader>
@@ -705,7 +705,7 @@ export default function Tratamentos() {
         </div>
       </main>
 
-      {/* Dialog de Detalhes */}
+     
       <Dialog open={dialogDetalhes} onOpenChange={setDialogDetalhes}>
         <DialogContent className="max-w-2xl">
           {tratamentoSelecionado && (

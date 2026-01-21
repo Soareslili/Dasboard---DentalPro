@@ -86,7 +86,7 @@ export const PatientDetail = ({ patient }: PatientDetailProps) => {
           </div>
         </div>
 
-        {/* Quick Info */}
+     
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
           <div className="p-3 rounded-lg bg-muted/50">
             <p className="text-xs text-muted-foreground">CPF</p>
