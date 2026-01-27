@@ -177,7 +177,7 @@ const Consultas = () => {
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [viewMode, setViewMode] = useState<"day" | "week">("day");
 
-  // Form states
+
   const [newAppointment, setNewAppointment] = useState({
     patientName: "",
     dentist: "",
@@ -239,7 +239,7 @@ const Consultas = () => {
       <Sidebar />
 
       <main className="flex-1 p-6 lg:p-8 overflow-auto">
-      
+
         <header className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
           <div>
             <h1 className="text-2xl lg:text-3xl font-bold text-foreground">
@@ -388,7 +388,7 @@ const Consultas = () => {
           </div>
         </header>
 
-     
+
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
           <Card className="bg-card border-border">
             <CardContent className="p-4">
@@ -444,22 +444,25 @@ const Consultas = () => {
           </Card>
         </div>
 
-    
+
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
-       
+
           <div className="lg:col-span-1 space-y-4">
             <Card className="bg-card border-border w-full">
               <CardContent className="p-4 w-full">
                 <CalendarMini
-                  selectedDate={selectedDate}
-                  onSelect={setSelectedDate}
+                  selected={selectedDate}
+                  onSelect={(date) => {
+                    setSelectedDate(date);
+                  }}
                 />
+
               </CardContent>
             </Card>
 
 
 
-         
+
             <Card className="bg-card border-border">
               <CardHeader className="pb-3">
                 <CardTitle className="text-sm font-medium flex items-center gap-2">
@@ -501,7 +504,7 @@ const Consultas = () => {
             </Card>
           </div>
 
-       
+
           <div className="lg:col-span-3">
             <Card className="bg-card border-border">
               <CardHeader className="flex flex-row items-center justify-between pb-4">
@@ -608,7 +611,7 @@ const Consultas = () => {
         </div>
       </main>
 
-    
+
       <Button
         className="fixed bottom-6 right-6 h-14 w-14 rounded-full shadow-lg lg:hidden"
         size="icon"

@@ -12,12 +12,12 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from ".
 import { Checkbox } from "../components/ui/checkbox";
 import { CalendarMini } from "../components/ui/CalendarMini";
 import { Progress } from "../components/ui/progress";
-import { 
-  Search, 
-  Plus, 
-  Users, 
-  DollarSign, 
-  Calendar as CalendarIcon, 
+import {
+  Search,
+  Plus,
+  Users,
+  DollarSign,
+  Calendar as CalendarIcon,
   Clock,
   Star,
   Award,
@@ -185,7 +185,8 @@ const Dentistas = () => {
   const [searchTerm, setSearchTerm] = useState("");
   const [statusFilter, setStatusFilter] = useState<string>("todos");
   const [specialtyFilter, setSpecialtyFilter] = useState<string>("todas");
-  const [selectedDate, setSelectedDate] = useState<Date | undefined>(new Date());
+const [selectedDate, setSelectedDate] = useState<Date>(new Date());
+
   const [isAddDialogOpen, setIsAddDialogOpen] = useState(false);
   const [selectedDentist, setSelectedDentist] = useState<Dentist | null>(null);
   const [isDetailDialogOpen, setIsDetailDialogOpen] = useState(false);
@@ -202,7 +203,7 @@ const Dentistas = () => {
 
   const filteredDentists = mockDentists.filter(dentist => {
     const matchesSearch = dentist.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                          dentist.cro.toLowerCase().includes(searchTerm.toLowerCase());
+      dentist.cro.toLowerCase().includes(searchTerm.toLowerCase());
     const matchesStatus = statusFilter === "todos" || dentist.status === statusFilter;
     const matchesSpecialty = specialtyFilter === "todas" || dentist.specialties.includes(specialtyFilter);
     return matchesSearch && matchesStatus && matchesSpecialty;
@@ -287,15 +288,15 @@ const Dentistas = () => {
   return (
     <div className="flex min-h-screen w-full bg-background">
       <Sidebar />
-      
+
       <main className="flex-1 p-4 md:p-6 overflow-auto">
-      
+
         <div className="mb-6">
           <h1 className="text-2xl md:text-3xl font-bold text-foreground">Dentistas</h1>
           <p className="text-muted-foreground">Gerencie profissionais, agendas e comissões</p>
         </div>
 
-    
+
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
           <Card className="border border-border">
             <CardContent className="p-4">
@@ -361,9 +362,9 @@ const Dentistas = () => {
             <TabsTrigger value="comissoes">Comissões</TabsTrigger>
           </TabsList>
 
-         
+
           <TabsContent value="dentistas" className="space-y-4">
-           
+
             <Card className="border border-border">
               <CardContent className="p-4">
                 <div className="flex flex-col md:flex-row gap-4">
@@ -416,7 +417,7 @@ const Dentistas = () => {
                             <Input
                               id="name"
                               value={newDentist.name}
-                              onChange={(e) => setNewDentist({...newDentist, name: e.target.value})}
+                              onChange={(e) => setNewDentist({ ...newDentist, name: e.target.value })}
                               placeholder="Dr. João Silva"
                             />
                           </div>
@@ -425,7 +426,7 @@ const Dentistas = () => {
                             <Input
                               id="cro"
                               value={newDentist.cro}
-                              onChange={(e) => setNewDentist({...newDentist, cro: e.target.value})}
+                              onChange={(e) => setNewDentist({ ...newDentist, cro: e.target.value })}
                               placeholder="SP-12345"
                             />
                           </div>
@@ -437,7 +438,7 @@ const Dentistas = () => {
                               id="email"
                               type="email"
                               value={newDentist.email}
-                              onChange={(e) => setNewDentist({...newDentist, email: e.target.value})}
+                              onChange={(e) => setNewDentist({ ...newDentist, email: e.target.value })}
                               placeholder="email@clinica.com"
                             />
                           </div>
@@ -446,7 +447,7 @@ const Dentistas = () => {
                             <Input
                               id="phone"
                               value={newDentist.phone}
-                              onChange={(e) => setNewDentist({...newDentist, phone: e.target.value})}
+                              onChange={(e) => setNewDentist({ ...newDentist, phone: e.target.value })}
                               placeholder="(11) 99999-0000"
                             />
                           </div>
@@ -461,9 +462,9 @@ const Dentistas = () => {
                                   checked={newDentist.specialties.includes(spec)}
                                   onCheckedChange={(checked) => {
                                     if (checked) {
-                                      setNewDentist({...newDentist, specialties: [...newDentist.specialties, spec]});
+                                      setNewDentist({ ...newDentist, specialties: [...newDentist.specialties, spec] });
                                     } else {
-                                      setNewDentist({...newDentist, specialties: newDentist.specialties.filter(s => s !== spec)});
+                                      setNewDentist({ ...newDentist, specialties: newDentist.specialties.filter(s => s !== spec) });
                                     }
                                   }}
                                 />
@@ -480,7 +481,7 @@ const Dentistas = () => {
                             min="0"
                             max="100"
                             value={newDentist.commissionRate}
-                            onChange={(e) => setNewDentist({...newDentist, commissionRate: parseInt(e.target.value) || 0})}
+                            onChange={(e) => setNewDentist({ ...newDentist, commissionRate: parseInt(e.target.value) || 0 })}
                           />
                         </div>
                         <Button onClick={handleAddDentist} className="w-full">
@@ -493,7 +494,7 @@ const Dentistas = () => {
               </CardContent>
             </Card>
 
-         
+
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {filteredDentists.map(dentist => (
                 <Card key={dentist.id} className=" border border-border hover:shadow-md transition-shadow">
@@ -548,9 +549,9 @@ const Dentistas = () => {
                       </div>
 
                       <div className="flex gap-2 pt-2">
-                        <Button 
-                          variant="outline" 
-                          size="sm" 
+                        <Button
+                          variant="outline"
+                          size="sm"
                           className="flex-1"
                           onClick={() => handleViewDentist(dentist)}
                         >
@@ -569,7 +570,7 @@ const Dentistas = () => {
             </div>
           </TabsContent>
 
-          
+
           <TabsContent value="agenda" className="space-y-4">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
               <Card className="lg:col-span-1">
@@ -580,13 +581,13 @@ const Dentistas = () => {
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <CalendarMini 
-                    mode="single"
-                    selected={selectedDate}
-                    onSelect={setSelectedDate}
-                    locale={ptBR}
-                    className="rounded-md border w-full"
-                  />
+                 <CalendarMini
+  selected={selectedDate}
+  onSelect={(date) => setSelectedDate(date)}
+  locale={ptBR}
+  className="w-full"
+/>
+S
                 </CardContent>
               </Card>
 
@@ -635,7 +636,7 @@ const Dentistas = () => {
               </Card>
             </div>
 
-           
+
             <Card>
               <CardHeader>
                 <CardTitle className="text-lg">Disponibilidade por Dentista</CardTitle>
@@ -660,15 +661,15 @@ const Dentistas = () => {
             </Card>
           </TabsContent>
 
-        
+
           <TabsContent value="comissoes" className="space-y-4">
-         
+
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {mockDentists.filter(d => d.status === "ativo").map(dentist => {
                 const dentistCommissions = mockCommissions.filter(c => c.dentistId === dentist.id);
                 const totalPaid = dentistCommissions.filter(c => c.status === "pago").reduce((sum, c) => sum + c.commissionValue, 0);
                 const totalPending = dentistCommissions.filter(c => c.status === "pendente").reduce((sum, c) => sum + c.commissionValue, 0);
-                
+
                 return (
                   <Card key={dentist.id}>
                     <CardContent className="p-4">
@@ -697,7 +698,7 @@ const Dentistas = () => {
               })}
             </div>
 
-          
+
             <Card>
               <CardHeader>
                 <CardTitle className="text-lg">Histórico de Comissões</CardTitle>
@@ -737,8 +738,8 @@ const Dentistas = () => {
                           </TableCell>
                           <TableCell>
                             {commission.status === "pendente" && (
-                              <Button 
-                                variant="ghost" 
+                              <Button
+                                variant="ghost"
                                 size="sm"
                                 onClick={() => handlePayCommission(commission)}
                               >
