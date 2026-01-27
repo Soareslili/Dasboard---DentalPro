@@ -17,14 +17,7 @@ import { ptBR } from "date-fns/locale";
 
 
 
-const shortPtBr = {
-  ...ptBR,
-  localize: {
-    ...ptBR.localize,
-    day: (n: number) =>
-      ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"][n],
-  },
-};
+
 
 
 interface Appointment {
