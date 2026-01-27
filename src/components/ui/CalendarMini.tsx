@@ -14,19 +14,18 @@ interface CalendarMiniProps {
   onSelect?: (date?: Date) => void;
   locale?: Locale;
   className?: string;
-
-
-  mode?: "single" | "range";
 }
 
 export function CalendarMini({
-  selected = new Date(),
+  selected,
   onSelect,
   locale = ptBR,
   className,
 }: CalendarMiniProps) {
-  const start = startOfMonth(selected);
-  const end = endOfMonth(selected);
+  const currentDate = selected ?? new Date();
+
+  const start = startOfMonth(currentDate);
+  const end = endOfMonth(currentDate);
 
   const days = eachDayOfInterval({ start, end });
   const firstDayWeek = getDay(start); // 0 = domingo
@@ -34,7 +33,7 @@ export function CalendarMini({
   return (
     <div className={cn("w-full", className)}>
       <h3 className="text-center font-medium mb-3 capitalize">
-        {format(selected, "MMMM yyyy", { locale })}
+        {format(currentDate, "MMMM yyyy", { locale })}
       </h3>
 
       <div className="grid grid-cols-7 text-center text-xs font-medium text-muted-foreground mb-2">
@@ -55,11 +54,12 @@ export function CalendarMini({
         {days.map((day) => {
           const isSelected =
             format(day, "yyyy-MM-dd") ===
-            format(selected, "yyyy-MM-dd");
+            format(currentDate, "yyyy-MM-dd");
 
           return (
             <button
               key={day.toISOString()}
+              type="button"
               onClick={() => onSelect?.(day)}
               className={cn(
                 "h-9 rounded-lg text-sm transition-all",
